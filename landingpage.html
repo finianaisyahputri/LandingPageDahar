@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dahar Well | Healthy Food That Fits Your Lifestyle</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface": "#1f1b14",
+                    "surface": "#fff8f1",
+                    "on-secondary-container": "#743d00",
+                    "surface-container-highest": "#eae1d5",
+                    "secondary-container": "#fda860",
+                    "surface-tint": "#44664a",
+                    "background": "#fff8f1",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "surface-bright": "#fff8f1",
+                    "tertiary-fixed": "#ffdbd0",
+                    "on-secondary-fixed": "#2f1500",
+                    "on-primary-container": "#13341c",
+                    "error-container": "#ffdad6",
+                    "on-surface-variant": "#424842",
+                    "secondary-fixed-dim": "#ffb77d",
+                    "surface-dim": "#e1d9cc",
+                    "primary-fixed": "#c6ecc8",
+                    "tertiary": "#994528",
+                    "inverse-primary": "#aad0ad",
+                    "on-error-container": "#93000a",
+                    "on-error": "#ffffff",
+                    "secondary": "#8e4e0a",
+                    "on-tertiary-container": "#581700",
+                    "on-background": "#1f1b14",
+                    "on-tertiary-fixed-variant": "#7b2f14",
+                    "on-primary-fixed-variant": "#2d4e33",
+                    "inverse-surface": "#343027",
+                    "error": "#ba1a1a",
+                    "secondary-fixed": "#ffdcc3",
+                    "on-tertiary-fixed": "#390b00",
+                    "primary": "#44664a",
+                    "surface-container-high": "#f0e7da",
+                    "inverse-on-surface": "#f8f0e3",
+                    "surface-variant": "#eae1d5",
+                    "on-primary-fixed": "#00210b",
+                    "outline": "#727971",
+                    "tertiary-container": "#dd7a59",
+                    "primary-container": "#7a9e7e",
+                    "primary-fixed-dim": "#aad0ad",
+                    "tertiary-fixed-dim": "#ffb59d",
+                    "surface-container": "#f5ede0",
+                    "surface-container-low": "#fbf2e5",
+                    "on-secondary-fixed-variant": "#6e3900",
+                    "outline-variant": "#c2c8bf",
+                    "on-primary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "lg": "24px",
+                    "xl": "40px",
+                    "unit": "4px",
+                    "sm": "8px",
+                    "container-max": "1200px",
+                    "xs": "4px",
+                    "xxl": "64px",
+                    "md": "16px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Quicksand"],
+                    "display": ["Quicksand"],
+                    "label-md": ["Plus Jakarta Sans"],
+                    "headline-md": ["Quicksand"],
+                    "headline-lg-mobile": ["Quicksand"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "label-sm": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        vertical-align: middle;
+      }
+      .perspective-card {
+        perspective: 1000px;
+      }
+      .glass-effect {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(12px);
+      }
+      .stagger-load > * {
+        opacity: 0;
+        transform: translateY(20px);
+        animation: fadeInUp 0.6s forwards;
+      }
+      @keyframes fadeInUp {
+        to { opacity: 1; transform: translateY(0); }
+      }
+    </style>
+</head>
+<body class="bg-surface font-body-md text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md shadow-[0px_4px_20px_rgba(122,158,126,0.08)]">
+<div class="flex justify-between items-center h-20 px-gutter md:px-xl max-w-container-max mx-auto">
+<div class="text-headline-md font-display font-bold text-primary">Dahar Well</div>
+<div class="hidden md:flex gap-lg items-center">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-md" href="#">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md" href="#menu">Menu</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md" href="#why-us">Why Us</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md" href="#how-it-works">How It Works</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md" href="#faq">FAQ</a>
+</div>
+<div class="flex items-center gap-md">
+<button class="hidden md:block px-md py-sm font-label-md text-primary hover:scale-105 transition-all">Login</button>
+<button class="bg-primary text-white px-lg py-sm rounded-full font-label-md hover:scale-105 hover:shadow-md transition-all active:scale-95">Order Now</button>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="px-gutter md:px-xl py-xxl max-w-container-max mx-auto overflow-hidden">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-xl items-center">
+<div class="stagger-load">
+<span class="inline-block px-md py-unit bg-primary-fixed text-on-primary-fixed-variant rounded-full font-label-sm mb-md">Nourishing Indonesian Heritage</span>
+<h1 class="font-display text-display lg:text-display mb-md leading-tight">Healthy Food That Fits Your <span class="text-primary italic">Lifestyle</span></h1>
+<p class="text-body-lg text-on-surface-variant mb-xl max-w-lg">Nutritious Indonesian meals with complete macro &amp; micronutrients starting from only Rp20.000.</p>
+<div class="flex flex-wrap gap-md">
+<button class="bg-primary text-white px-xl py-md rounded-full font-label-md hover:scale-105 hover:shadow-lg transition-all active:scale-95">Order Now</button>
+<button class="bg-white border-2 border-primary-container text-primary px-xl py-md rounded-full font-label-md hover:bg-surface-container transition-all">See Today's Menu</button>
+</div>
+<div class="mt-xl flex items-center gap-md">
+<div class="flex -space-x-4">
+<div class="w-10 h-10 rounded-full border-2 border-white overflow-hidden bg-surface-dim">
+<img class="w-full h-full object-cover" data-alt="A close-up portrait of a smiling young Indonesian woman with glowing skin, representing a health-conscious customer, in a bright and airy modern setting with soft daylight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAi-Bn5gNsIGsFPf_PsRXJSuiwM4vlnTRod4k_n9dw3JkWcPXDZwLb0wdNhVaDKo4qqUOmm6bT5XOIvtdkm-i7n2SK2-vnfHHpeyRf-0l8XzHPLTSsKkMwBax7X5dhoOC8eWr7guTubOkqeGJ7R5iAGdjf3nAm1zAhM3ng7W5MuFveeCbcL4q_1GBo5_XBeX1411S8BSr0nnX5oshgC1nxsW7UnnNPS4CLgd2muvZttw7jOJX1fHEgqfg"/>
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-white overflow-hidden bg-surface-dim">
+<img class="w-full h-full object-cover" data-alt="A portrait of a cheerful Indonesian office worker enjoying a healthy lunch, set in a clean minimalist office environment with warm natural light and greenery in the background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAT83JdqtxHUZuEt_9Phos5qSdQDGR68YzqYGdA-7HEw3wW0t3SLDQvYTGlCh8Gxk_ZyOau57s3m4GQuYReTvpJzYOxiQv-kTQ_IGT4naLl1T41seSR2Eu9EqGjCOsrsm4ShEf0yEfK7CUMkV8XmHbdY1vdXM-lKhEl7uKODIUKzDQ9X5mIk76WVVOGjOxBbnB9W0Y6RnAJkJrpdGWotL2R48bAS3Hp7i0bWunikjIwNPeM9_fP2oKkZw"/>
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-white overflow-hidden bg-surface-dim">
+<img class="w-full h-full object-cover" data-alt="A profile photo of a happy Indonesian fitness enthusiast in workout gear, radiating wellness and energy, captured in a high-key bright studio style with organic green accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuu3K-b-yDVIwhVhOCAc5cOJAXHp13Sp_B8X_Jymr5tUXsM0RJnja8p4ucSIKy_A2TCLmZjYF8Gq3Idbdcua1XHkYxnPSiXI5FwMWB70hzK2AtSkhh6lGcoZyad_TT8KCGcZ7PG_3hHovfPkb_H6sK4-UFbZxW9Ht_TOgUFeBsMAgxY3ez-ZCXS2Bopnh-iuTx5ynKUzaIQ_Bmf-tY5gIZjaqQp8DYwr7mgmHl0zzz1D-lpbfvKCVmPA"/>
+</div>
+</div>
+<p class="text-label-sm text-on-surface-variant">Trusted by <span class="font-bold text-primary">2,500+</span> daily users in Jakarta</p>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -top-10 -right-10 w-64 h-64 bg-secondary-container/20 rounded-full blur-3xl -z-10"></div>
+<div class="rounded-xl overflow-hidden shadow-xl aspect-square relative group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A gourmet, top-down view of a modern Indonesian healthy meal featuring brown rice, perfectly grilled chicken breast, vibrant steamed water spinach, and colorful carrot slices. The plate is arranged artfully on a light wooden table with soft organic shadows and high-end food photography lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAB9OTYlpnys3aUr7b_YTqOOesMILmERMs6-3TFcn2-CKL4mOPlk24TsB6qrLbuEGQOs7Z_6sTmsra0e-9R9KJIwO3MLZVrjuGZPp5kOa7sGDzZuTmugI-dWkXbaXAnsxcGpV9W7PMxsKJcZmZpjo-QrPLG5IEnSMy9AKUi53D_xyPANF_OuVk8nMqIGbnOKltzpiz-h9AJLNVcph4gVaoY40zQ916c6AhbhrI6zUpbmslP2z_s_AcPCw"/>
+<div class="absolute bottom-6 left-6 right-6 glass-effect p-md rounded-lg flex items-center justify-between border border-white/40">
+<div>
+<p class="font-bold text-primary">Today's Special</p>
+<p class="text-label-sm text-on-surface-variant">Chicken Pecel with Quinoa Mix</p>
+</div>
+<div class="bg-secondary text-white px-md py-sm rounded-full font-bold">Rp20k</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Dahar Well -->
+<section class="bg-surface-container py-xxl" id="why-us">
+<div class="px-gutter md:px-xl max-w-container-max mx-auto text-center">
+<h2 class="font-display text-headline-lg mb-xl">The Dahar Well Difference</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-lg">
+<!-- Card 1 -->
+<div class="bg-white p-lg rounded-lg shadow-[0px_4px_20px_rgba(122,158,126,0.08)] hover:-translate-y-2 transition-transform duration-300">
+<div class="w-14 h-14 bg-primary-fixed rounded-full flex items-center justify-center mx-auto mb-md">
+<span class="material-symbols-outlined text-primary text-3xl">restaurant</span>
+</div>
+<h3 class="font-bold text-headline-md mb-sm">Balanced Nutrition</h3>
+<p class="text-on-surface-variant text-body-md">Precision-calculated macros and micros designed by nutritionists.</p>
+</div>
+<!-- Card 2 -->
+<div class="bg-white p-lg rounded-lg shadow-[0px_4px_20px_rgba(122,158,126,0.08)] hover:-translate-y-2 transition-transform duration-300">
+<div class="w-14 h-14 bg-secondary-fixed rounded-full flex items-center justify-center mx-auto mb-md">
+<span class="material-symbols-outlined text-secondary text-3xl">payments</span>
+</div>
+<h3 class="font-bold text-headline-md mb-sm">Affordable Price</h3>
+<p class="text-on-surface-variant text-body-md">Premium quality healthy food shouldn't break the bank. Just Rp20k.</p>
+</div>
+<!-- Card 3 -->
+<div class="bg-white p-lg rounded-lg shadow-[0px_4px_20px_rgba(122,158,126,0.08)] hover:-translate-y-2 transition-transform duration-300">
+<div class="w-14 h-14 bg-primary-fixed rounded-full flex items-center justify-center mx-auto mb-md">
+<span class="material-symbols-outlined text-primary text-3xl">calendar_today</span>
+</div>
+<h3 class="font-bold text-headline-md mb-sm">Pre Order System</h3>
+<p class="text-on-surface-variant text-body-md">Reduce food waste and ensure freshness with our easy booking.</p>
+</div>
+<!-- Card 4 -->
+<div class="bg-white p-lg rounded-lg shadow-[0px_4px_20px_rgba(122,158,126,0.08)] hover:-translate-y-2 transition-transform duration-300">
+<div class="w-14 h-14 bg-secondary-fixed rounded-full flex items-center justify-center mx-auto mb-md">
+<span class="material-symbols-outlined text-secondary text-3xl">eco</span>
+</div>
+<h3 class="font-bold text-headline-md mb-sm">Fresh Everyday</h3>
+<p class="text-on-surface-variant text-body-md">Ingredients sourced daily from local sustainable farms.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Menu -->
+<section class="py-xxl px-gutter md:px-xl max-w-container-max mx-auto" id="menu">
+<div class="flex flex-col md:flex-row justify-between items-end mb-xl gap-md">
+<div class="max-w-xl">
+<h2 class="font-display text-headline-lg mb-sm">Weekly Highlights</h2>
+<p class="text-on-surface-variant text-body-md">Our chef's selection of the most popular healthy Indonesian fusions.</p>
+</div>
+<button class="text-primary font-bold hover:underline flex items-center gap-sm">
+                    View Full Menu
+                    <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+<!-- Food Card 1 -->
+<div class="bg-white rounded-lg overflow-hidden shadow-[0px_4px_20px_rgba(122,158,126,0.08)] group">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A delicious Crispy Chicken Katsu served with brown rice, shredded cabbage, green beans, and honey-glazed carrots. Presented on a white ceramic plate in a minimalist kitchen setting with a soft morning light aesthetic and organic shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0QlhhPHdhGpnsT7256sxJm4A4n2qOKeMRapr3K3jIlwnIs8vXqJw2x-nvg8TagHBiTFDNzfQAhsyHlIqL00mnsr5_AC9svGqLPuny0VNBJQVbhvfBkfZYYGuCfoKwBUMFhSyuZPRMvtmHJLNtcDyThjf5q8tIkFVULDzyFStSKdKJmwIqtrYJgTlT1W0fTtDugrsN24cHMN3tu99DbCAO7_hmdAFV-jQ3Fpk6-MD4TrPrWFVV2QAoCg"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-md py-xs rounded-full text-label-sm font-bold text-primary">High Protein</div>
+</div>
+<div class="p-lg text-center">
+<h3 class="font-bold text-headline-md mb-xs">Crispy Chicken Katsu</h3>
+<p class="text-on-surface-variant text-label-sm mb-md">Rice, Cabbage/Green Beans, Carrots</p>
+<div class="flex items-center justify-between mt-lg">
+<span class="text-headline-md font-bold text-secondary">Rp20.000</span>
+<button class="bg-primary text-white px-lg py-sm rounded-full font-label-md hover:bg-surface-tint transition-all">Order</button>
+</div>
+</div>
+</div>
+<!-- Food Card 2 -->
+<div class="bg-white rounded-lg overflow-hidden shadow-[0px_4px_20px_rgba(122,158,126,0.08)] group">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Grilled Mackerel fish fillet with crispy skin, served alongside steamed red rice and vibrant water spinach with a hint of garlic. The dish is styled on a neutral stone plate with an airy, high-contrast, modern organic food presentation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVc_b2_4E6hnsx9BN5VkpnZQfv-Y_9Tw5HceXRSZ8_HY1Tmc6Mc_TyVDTYeSS1k8XZ4zilc6Kx3W5J2iiL4L7atX2j9FYcXHYnOIdb47K2RP--k2EOp4EUaKPlFms2wt-hhrNRZqNfC8sSLpOjNiX7Zp74Tkwho7mgrqEK39hWdeyooUXcjFd3G5R5CKWEAhfH1xe0UvOmeIrgHYPFkJqKzp1EnG-0V_cpesDpMAJCZ0RPTAlbPk1QSA"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-md py-xs rounded-full text-label-sm font-bold text-secondary">Omega 3 Rich</div>
+</div>
+<div class="p-lg text-center">
+<h3 class="font-bold text-headline-md mb-xs">Grilled Mackerel</h3>
+<p class="text-on-surface-variant text-label-sm mb-md">Rice, Water Spinach (Kangkung)</p>
+<div class="flex items-center justify-between mt-lg">
+<span class="text-headline-md font-bold text-secondary">Rp20.000</span>
+<button class="bg-primary text-white px-lg py-sm rounded-full font-label-md hover:bg-surface-tint transition-all">Order</button>
+</div>
+</div>
+</div>
+<!-- Food Card 3 -->
+<div class="bg-white rounded-lg overflow-hidden shadow-[0px_4px_20px_rgba(122,158,126,0.08)] group">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Savory Chicken Teriyaki with sesame seeds, served with a mix of stir-fried vegetables and fluffy white rice. The photography style is minimalist, clean, and bright, with a soft Sage Green background and professional studio lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBm1LuN9Sd5rjMcvtZwBeC70yZpr7fDHol7_DzECwwvdz05OfMQU4iIc7rCCIsVIfNp_MJl2d_8G_lPxzw8NDu81ANM2D_SHrLQEO0uUU7ctX-v3e8VuizBPlIUQ4qQqwIO3hPU2pKZSF3d1BSTbn_DeVGdwoJeCzC2PCku_b0IdY5lsJjCyFRSS7k2JlQ3OaWbZGZ3_Cv8WsxXGv4QkZDB4c-SbjHP6KFkbfUXsWiCYBcCj-TMVfOw_A"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-md py-xs rounded-full text-label-sm font-bold text-primary">Chef's Choice</div>
+</div>
+<div class="p-lg text-center">
+<h3 class="font-bold text-headline-md mb-xs">Chicken Teriyaki</h3>
+<p class="text-on-surface-variant text-label-sm mb-md">Rice, Mixed Seasonal Vegetables</p>
+<div class="flex items-center justify-between mt-lg">
+<span class="text-headline-md font-bold text-secondary">Rp20.000</span>
+<button class="bg-primary text-white px-lg py-sm rounded-full font-label-md hover:bg-surface-tint transition-all">Order</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Nutrition Section -->
+<section class="bg-surface-container-low py-xxl">
+<div class="px-gutter md:px-xl max-w-container-max mx-auto">
+<div class="text-center mb-xl">
+<h2 class="font-display text-headline-lg mb-sm">Healthy Doesn't Mean Expensive</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">We prove that nutritionist-approved meals can be accessible to everyone without compromising on taste or quality.</p>
+</div>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-md">
+<div class="p-lg bg-white rounded-lg shadow-sm border border-outline-variant/30 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-md">fitness_center</span>
+<h4 class="font-bold mb-xs">High Protein</h4>
+<p class="text-label-sm text-on-surface-variant">25g+ protein per serving to support muscle recovery.</p>
+</div>
+<div class="p-lg bg-white rounded-lg shadow-sm border border-outline-variant/30 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-secondary text-4xl mb-md">energy_savings_leaf</span>
+<h4 class="font-bold mb-xs">Balanced Carbs</h4>
+<p class="text-label-sm text-on-surface-variant">Slow-release energy with complex carb options.</p>
+</div>
+<div class="p-lg bg-white rounded-lg shadow-sm border border-outline-variant/30 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-md">nutrition</span>
+<h4 class="font-bold mb-xs">Fresh Veggies</h4>
+<p class="text-label-sm text-on-surface-variant">At least 2 servings of fiber-rich local greens.</p>
+</div>
+<div class="p-lg bg-white rounded-lg shadow-sm border border-outline-variant/30 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-secondary text-4xl mb-md">vital_signs</span>
+<h4 class="font-bold mb-xs">Daily Nutrition</h4>
+<p class="text-label-sm text-on-surface-variant">100% of your daily essential micronutrient needs.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- How It Works -->
+<section class="py-xxl px-gutter md:px-xl max-w-container-max mx-auto" id="how-it-works">
+<h2 class="font-display text-headline-lg mb-xl text-center">How It Works</h2>
+<div class="relative">
+<div class="hidden lg:block absolute top-1/2 left-0 w-full h-1 bg-primary-container -translate-y-1/2 -z-10 opacity-30"></div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-xl">
+<div class="bg-white lg:bg-transparent p-lg rounded-lg text-center relative">
+<div class="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center font-bold mx-auto mb-md ring-8 ring-surface shadow-md">1</div>
+<h4 class="font-bold mb-sm">Pick Your Menu</h4>
+<p class="text-on-surface-variant text-body-md">Choose from our curated daily options before 8 PM.</p>
+</div>
+<div class="bg-white lg:bg-transparent p-lg rounded-lg text-center relative">
+<div class="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center font-bold mx-auto mb-md ring-8 ring-surface shadow-md">2</div>
+<h4 class="font-bold mb-sm">Secure Payment</h4>
+<p class="text-on-surface-variant text-body-md">Confirm your order via WhatsApp or our integrated app.</p>
+</div>
+<div class="bg-white lg:bg-transparent p-lg rounded-lg text-center relative">
+<div class="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center font-bold mx-auto mb-md ring-8 ring-surface shadow-md">3</div>
+<h4 class="font-bold mb-sm">Chef Preparation</h4>
+<p class="text-on-surface-variant text-body-md">Our chefs cook your meal fresh early the next morning.</p>
+</div>
+<div class="bg-white lg:bg-transparent p-lg rounded-lg text-center relative">
+<div class="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center font-bold mx-auto mb-md ring-8 ring-surface shadow-md">4</div>
+<h4 class="font-bold mb-sm">Next-Day Delivery</h4>
+<p class="text-on-surface-variant text-body-md">Delivered to your doorstep by lunchtime, fresh and hot.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="bg-primary/5 py-xxl">
+<div class="px-gutter md:px-xl max-w-container-max mx-auto">
+<h2 class="font-display text-headline-lg mb-xl text-center">What Our Community Says</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+<div class="bg-white p-lg rounded-lg shadow-sm">
+<div class="flex text-secondary-container mb-md">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic text-on-surface-variant mb-lg">"Dahar Well has completely changed my work-life balance. I no longer worry about lunch, and the food actually tastes amazing for the price!"</p>
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 rounded-full bg-surface-dim overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a young professional Indonesian man, smiling warmly at the camera, clean-shaven, in a casual shirt, modern office lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOZuiy2K8jsMmjuKRwEUZCIygmAq3dOlCFZqhUugVEDsQO4JdERRzUOmF7NXVzHDlaBWfJ9OIr6vzVbbGnhZJvflH6J5uy2SDKFpg6kGP3TU_yIenY9BYuEwY9vO4HWHGeR9YiCVw3kS7-50pZGAt4ifdzMapaN9ZaPq_12bJU7Vz4EFOCP7_4c6hGMhCXJ5eKKvO-suUckz-0Ok5O6vDPeFxKF5j2B3p5OfT8i1vqSn206YGuZvVEYQ"/>
+</div>
+<div>
+<h5 class="font-bold text-label-md">Andra Pratama</h5>
+<p class="text-label-sm text-outline">Software Engineer</p>
+</div>
+</div>
+</div>
+<div class="bg-white p-lg rounded-lg shadow-sm border-2 border-primary/20 scale-105 z-10">
+<div class="flex text-secondary-container mb-md">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic text-on-surface-variant mb-lg">"Finally, a healthy food service that understands Indonesian flavors. The Chicken Katsu is my absolute favorite, and it's so filling!"</p>
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 rounded-full bg-surface-dim overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Close up of a professional Indonesian woman with a friendly smile, wearing a blazer, high-key bright lighting, modern professional aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEz3t46xdm7Ll4B7W07yeZjrZRzV2FoYdW4k3bhEXFk6GEV4PeWVVl6dKT168Iwnfg5Airyt2Six1zfIgvS1ej2mlaRcuvQ4U1fjwYgP5jZFPjmwZIcB3wvqr59PBKgoaymh2Rgfekx9yJ55-l7XhfX5_i7cMLnRonJoXRu7sjfe_hBYSZGkx6CJPDrWA0odApcgCcD4C8CpuSK53YS7k_JrY5IBUsQvZFpCB4aY4nzRr0aO8pKdo71A"/>
+</div>
+<div>
+<h5 class="font-bold text-label-md">Siti Rahma</h5>
+<p class="text-label-sm text-outline">Fitness Instructor</p>
+</div>
+</div>
+</div>
+<div class="bg-white p-lg rounded-lg shadow-sm">
+<div class="flex text-secondary-container mb-md">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic text-on-surface-variant mb-lg">"The pre-order system is so convenient. I just set my menu for the week and forget about it. Best 20k I spend every day."</p>
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 rounded-full bg-surface-dim overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a male Indonesian creative freelancer with glasses, smiling confidently, soft natural light through a window, airy vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBa4ZEdRMVkYxpy62rCp1mj44Lso7JHUEeqiLH-VNFxq4kvF8TjH8DP3SpWPvpr9eRXIChNQ_6Yf9cbgdPEX7UuYd-6NrOMYZvvlp8_iipxvfYfZZe3jj8ZKdoprx4NgICWRAI1nKkf_L-UCevX9H_wKlvgfR5V7Y85u0-HZ9S7tW0YDSZsqfc2_x6idbg0q76Kwe3s1NiDueF_Cpn4KlDCs-OGVhWdiV6uaNCxIddfzS9GeHhNDOJalg"/>
+</div>
+<div>
+<h5 class="font-bold text-label-md">Budi Hartono</h5>
+<p class="text-label-sm text-outline">Graphic Designer</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="py-xxl px-gutter md:px-xl max-w-container-max mx-auto" id="faq">
+<h2 class="font-display text-headline-lg mb-xl text-center">Frequently Asked Questions</h2>
+<div class="max-w-2xl mx-auto space-y-md">
+<details class="group bg-white p-md rounded-lg border border-outline-variant/30 open:shadow-md transition-all">
+<summary class="flex justify-between items-center cursor-pointer list-none font-bold">
+<span>How does the pre-order system work?</span>
+<span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<p class="mt-md text-on-surface-variant">You must place your order by 8 PM the evening before you want your delivery. This allows our chefs to source the exact amount of fresh ingredients needed, reducing waste and keeping prices low.</p>
+</details>
+<details class="group bg-white p-md rounded-lg border border-outline-variant/30 open:shadow-md transition-all">
+<summary class="flex justify-between items-center cursor-pointer list-none font-bold">
+<span>Is there a delivery fee?</span>
+<span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<p class="mt-md text-on-surface-variant">We offer free delivery for orders within a 5km radius of our central kitchens. Beyond that, a small flat fee of Rp5.000 applies.</p>
+</details>
+<details class="group bg-white p-md rounded-lg border border-outline-variant/30 open:shadow-md transition-all">
+<summary class="flex justify-between items-center cursor-pointer list-none font-bold">
+<span>Can I customize my macro ratios?</span>
+<span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<p class="mt-md text-on-surface-variant">Currently, we offer standard nutritionist-approved portions. However, you can choose "Low Carb" or "Extra Protein" options for a small additional charge on selected menu items.</p>
+</details>
+<details class="group bg-white p-md rounded-lg border border-outline-variant/30 open:shadow-md transition-all">
+<summary class="flex justify-between items-center cursor-pointer list-none font-bold">
+<span>What payment methods do you accept?</span>
+<span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<p class="mt-md text-on-surface-variant">We accept GoPay, OVO, Dana, and Bank Transfers. Subscriptions can be paid monthly for additional discounts.</p>
+</details>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="px-gutter md:px-xl py-xxl">
+<div class="max-w-container-max mx-auto bg-primary rounded-xl p-xl text-center text-white relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2 blur-2xl"></div>
+<div class="relative z-10">
+<h2 class="font-display text-display mb-md">Start Eating Better Today</h2>
+<p class="text-body-lg mb-xl max-w-xl mx-auto opacity-90">Join thousands of Jakartans who have made the switch to a healthier, more affordable lifestyle with Dahar Well.</p>
+<div class="flex flex-wrap justify-center gap-md">
+<button class="bg-secondary text-white px-xl py-md rounded-full font-bold flex items-center gap-md hover:scale-105 transition-all shadow-lg">
+<span class="material-symbols-outlined">chat</span>
+                            Order via WhatsApp
+                        </button>
+<button class="bg-white text-primary px-xl py-md rounded-full font-bold hover:bg-surface-container transition-all">
+                            View This Week's Menu
+                        </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container mt-xxl py-xxl">
+<div class="max-w-container-max mx-auto px-gutter md:px-xl grid grid-cols-1 md:grid-cols-4 gap-lg">
+<div class="col-span-1 md:col-span-1">
+<div class="text-headline-md font-display font-bold text-primary mb-4">Dahar Well</div>
+<p class="text-on-surface-variant text-body-md mb-md">Nourishing Indonesian Heritage. Healthy eating made simple, fresh, and affordable.</p>
+<div class="flex gap-md">
+<a class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center text-primary hover:bg-primary-container transition-colors" href="#">
+<span class="material-symbols-outlined">face_nod</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center text-primary hover:bg-primary-container transition-colors" href="#">
+<span class="material-symbols-outlined">photo_camera</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center text-primary hover:bg-primary-container transition-colors" href="#">
+<span class="material-symbols-outlined">alternate_email</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-bold mb-md">Quick Links</h4>
+<ul class="space-y-sm">
+<li><a class="text-on-surface-variant hover:text-secondary transition-all font-label-md" href="#">Home</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-all font-label-md" href="#menu">Menu</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-all font-label-md" href="#why-us">Why Us</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-all font-label-md" href="#how-it-works">How It Works</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-md">Support</h4>
+<ul class="space-y-sm">
+<li><a class="text-on-surface-variant hover:text-secondary transition-all font-label-md" href="#faq">FAQ</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-all font-label-md" href="#">Privacy Policy</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-all font-label-md" href="#">Terms of Service</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-all font-label-md" href="#">Contact Us</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-md">Location</h4>
+<p class="text-on-surface-variant text-body-md mb-md">Kuningan District, South Jakarta<br/>DKI Jakarta, 12940</p>
+<div class="flex items-center gap-sm text-primary font-bold">
+<span class="material-symbols-outlined">phone</span>
+<span>+62 812-3456-7890</span>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-gutter md:px-xl mt-xxl pt-lg border-t border-outline-variant/30 text-center">
+<p class="text-on-surface-variant text-label-sm">© 2024 Dahar Well. Nourishing Indonesian Heritage. All rights reserved.</p>
+</div>
+</footer>
+<script>
+        // Simple animation on scroll
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fadeInUp');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('opacity-100'); // Base state
+        });
+
+        // Hover effects for menu cards
+        const cards = document.querySelectorAll('.perspective-card');
+        cards.forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+                const rotateX = (y - centerY) / 10;
+                const rotateY = (centerX - x) / 10;
+                card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'rotateX(0) rotateY(0)';
+            });
+        });
+    </script>
+</body></html>
